@@ -1,0 +1,28 @@
+# ===== STM32CubeIDE build artifacts =====
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.d
+*.su
+*.list
+
+# ===== IDE local settings and caches =====
+.settings/
+.metadata/
+*.launch
+**/.plugins/
+**/.indexes/
+**/.history/
+
+# ===== CubeMX temporary/backup files =====
+*.ioc.user
+*.ioc.backup
+*~
+
+# ===== OS junk files =====
+.DS_Store
+Thumbs.db
